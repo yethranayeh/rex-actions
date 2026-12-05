@@ -4,6 +4,13 @@ A [Rex](https://www.superlogical.com/rex) action that sends a short "hi" to Clau
 
 Agent subscriptions count usage in windows of a few hours that start with your first message. If you send that message early, the window resets sooner, and you get a fresh one while you are still working. With this action, you can do that from your phone: open the Rex command palette, run **Agent Warmup**, and see what each client answered.
 
+<p>
+  <img src="images/ios-palette.webp" alt="Agent Warmup found by searching the Rex command palette on iOS" width="260">
+  <img src="images/ios-results.webp" alt="Agent Warmup results on iOS, with Claude Code, Codex and OpenCode all ok" width="260">
+</p>
+
+<img src="images/mac-results.webp" alt="Agent Warmup results on a Mac, showing each client's model and reply" width="520">
+
 ## What it does not do
 
 - **It does not add usage.** It only moves when your window starts. Weekly limits still apply.
